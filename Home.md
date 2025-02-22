@@ -5,6 +5,6 @@ Welcome to the Assignment3_ProjectDevelopment wiki!
 **Chosen Tool:** Git (via GitHub)
 
 **Top 3 Reasons for Choosing Git:**
-1. **Distributed Versioning:** Every developer has a complete local copy, enhancing collaboration.
-2. **Branching & Merging:** Git’s robust branching model supports parallel development.
-3. **CI/CD Integration:** Git integrates effectively with continuous integration tools and pipelines.
+1. **Easy Branching:** Quickly create feature branches for isolated development.
+2. **Clear Commit History:** Track changes with detailed, timestamped commits.
+3. **Collaborative Pull Requests:** Streamline code reviews and merge contributions.
